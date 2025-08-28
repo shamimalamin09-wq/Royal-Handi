@@ -1,0 +1,55 @@
+Frontend Project Prompt for AI/Developer:
+
+Project Name: Royal Handi – Restaurant Management Frontend
+
+Tech Stack:
+- React (Vite)
+- ShadCN UI
+- TypeScript (optional, recommended for production-level code)
+- Backend API URLs will be empty for now – use mock data for all functionality, as this is for presentation to the owner.
+
+User Roles & Login:
+1. Owner – Full access to dashboard, staff management, sales, stock, and reports.
+2. Staff – Limited access, tasks, and sales input.
+3. Customer – Can view menu and place orders (mock demo).
+- The frontend should support login as any type of user so the owner can switch roles and view all dashboards and features.
+
+Main Features (Frontend Implementation – All Functionality Accessible):
+- Dashboard: Role-based dashboards for Owner, Staff, and Customer with sidebar navigation.
+- Daily Sales & Expenses: Summary cards showing mock sales and expense data in tabular format.
+- Stock/Inventory Management: Track products, stock levels, and alerts for low stock in tables.
+- Staff Management: Owner can create, edit, and manage staff accounts.
+- Orders & Table Booking: Staff and Owner can create/manage orders and table reservations.
+- **Order Dashboard:** Dedicated dashboard for taking orders, including:
+    - Table selection
+    - Product selection
+    - Quantity and modifiers
+    - Discounts or special instructions
+    - **Ability to create mock orders**
+    - One-click receipt generation (mock)
+    - All orders, tables, products, and sales displayed in tabular format
+- Monthly Reports: Charts and tables for profits, losses, and top-selling products.
+- Discount & Rewards: Automatic discounts and rewards displayed (mock data).
+- Alerts & Notifications: Mock notifications for low stock, abnormal sales, or expenses.
+- Sales & Expense Analysis: Interactive charts and tables for insights on sales and expenses.
+- Staff Task Tracking: Owner can view staff assignments and task progress in tables.
+- Customer Feedback: Display mock ratings and reviews in tables.
+- Online Orders (Optional): UI for customers to place orders (mock data only).
+- Responsive Design: Fully accessible on mobile and desktop.
+
+UI/UX Requirements:
+- Clean, production-level design suitable for real-world deployment.
+- Sidebar navigation with collapsible menus for different modules.
+- Role-based views with easy-to-understand cards, tables, and charts.
+- Use ShadCN components for buttons, cards, tables, modals, and charts.
+- Smooth interactions, professional typography, clear call-to-action buttons.
+- Mock data should simulate real usage, so the owner can interact with every functionality.
+- The UI should allow logging in as any user type and see every dashboard and feature accessible to that role.
+- **Every single functionality, including orders, tables, products, staff, reports, and notifications, should be implemented in the frontend using mock data in tabular format wherever appropriate.**
+- **Mock order creation should be fully functional in the frontend for demonstration.**
+
+Additional Notes:
+- Every functionality should be accessible now using mock data.
+- Backend URLs are intentionally empty; all data comes from mock JSON for demo purposes.
+- Prepare a production-ready, modular, and scalable project structure.
+- Ensure the UI is intuitive and professional, so even non-technical users can navigate easily.
